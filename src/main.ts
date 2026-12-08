@@ -31,8 +31,8 @@ const PACE_SEC: Record<Pace, number> = { slow: 4, normal: 3, fast: 2 } // one fu
 const RECOVER_HOLD = 15
 const RECOVER_IN = 3
 
-let ui: Lang = 'ja'
-let t: Dict = dict.ja
+let ui: Lang = 'en'
+let t: Dict = dict.en
 let S: Settings = { ...DEFAULTS }
 let H: History = { days: {}, power: [] }
 let safetyOk = false
