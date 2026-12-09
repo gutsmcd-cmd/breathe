@@ -13,7 +13,7 @@
 
 **English:** A calm, offline breathing guide. Energy Breath (Wim Hof-style) rounds with hold timer and history, plus Box, 4-7-8, Calm 4-6 and Custom patterns. Free, no ads, no login, works offline. Data stays on your device. Not medical advice. "Wim Hof" is used descriptively only; this app is not affiliated with Wim Hof or Innerfire.
 
-Live: https://gutsmcd-cmd.github.io/iki-wo-suu/
+Live: https://gutsmcd-cmd.github.io/breathe/
 
 ## Develop
 
